@@ -1,6 +1,6 @@
 {
   "format": "hugging-force/catalog@1",
-  "fetchedAt": "2026-12-10T09:28:35.959Z",
+  "fetchedAt": "2026-12-11T09:28:28.508Z",
   "source": {
     "name": "Hugging Face Hub API",
     "url": "https://huggingface.co/api/models",
@@ -20,42 +20,42 @@
       "gated": false,
       "createdAt": "2022-03-02T23:29:04.000Z",
       "parameters": 110106428,
-      "downloads": 30400221,
-      "downloadsAllTime": 3322802707,
+      "downloads": 30194454,
+      "downloadsAllTime": 3323756816,
       "likes": 2839,
-      "trendingScore": 3,
+      "trendingScore": 2,
       "parents": [],
       "tree": {
         "finetune": {
-          "count": 7313,
+          "count": 7317,
           "top": [
             {
               "id": "GuardrailsAI/prompt-saturation-attack-detector",
-              "downloads": 168856,
+              "downloads": 165268,
               "likes": 2,
               "createdAt": "2024-11-07T21:16:59.000Z"
             },
             {
               "id": "pritamdeb68/BERTAIDetector",
-              "downloads": 46954,
+              "downloads": 46071,
               "likes": 1,
               "createdAt": "2025-01-25T15:12:36.000Z"
             },
             {
               "id": "huggingface-mic/bert-base-uncased-mic",
-              "downloads": 3839,
+              "downloads": 3817,
               "likes": 0,
               "createdAt": "2026-10-07T12:13:24.000Z"
             },
             {
               "id": "boltuix/bert-lite",
-              "downloads": 3137,
+              "downloads": 3134,
               "likes": 14,
               "createdAt": "2025-04-04T18:26:42.000Z"
             },
             {
               "id": "utahnlp/tevatron-elastic-bert-retriever-depth",
-              "downloads": 2036,
+              "downloads": 2109,
               "likes": 0,
               "createdAt": "2026-07-11T05:30:18.000Z"
             }
@@ -66,25 +66,25 @@
           "top": [
             {
               "id": "vllm-sr/lora_intent_classifier_bert-base-uncased_model",
-              "downloads": 748,
+              "downloads": 741,
               "likes": 1,
               "createdAt": "2025-09-13T16:07:55.000Z"
             },
             {
               "id": "vllm-sr/lora_pii_detector_bert-base-uncased_model",
-              "downloads": 328,
+              "downloads": 327,
               "likes": 0,
               "createdAt": "2025-09-13T16:09:10.000Z"
             },
             {
               "id": "vllm-sr/lora_jailbreak_classifier_bert-base-uncased_model",
-              "downloads": 148,
+              "downloads": 141,
               "likes": 0,
               "createdAt": "2025-09-13T16:10:27.000Z"
             },
             {
               "id": "vllm-sr/lora_intent_classifier_modernbert-base_model",
-              "downloads": 66,
+              "downloads": 65,
               "likes": 1,
               "createdAt": "2025-09-13T16:08:42.000Z"
             },
@@ -101,31 +101,31 @@
           "top": [
             {
               "id": "Xenova/bert-base-uncased",
-              "downloads": 4599,
+              "downloads": 4584,
               "likes": 2,
               "createdAt": "2023-05-02T21:26:05.000Z"
             },
             {
               "id": "Intel/polite-guard",
-              "downloads": 959,
+              "downloads": 954,
               "likes": 18,
               "createdAt": "2024-12-16T17:17:43.000Z"
             },
             {
               "id": "specific-AI/email-agent-phishing-detection",
-              "downloads": 472,
+              "downloads": 487,
               "likes": 0,
               "createdAt": "2026-07-27T02:41:21.000Z"
             },
             {
               "id": "specific-AI/email-agent-triage",
-              "downloads": 358,
+              "downloads": 363,
               "likes": 0,
               "createdAt": "2026-07-27T02:35:50.000Z"
             },
             {
               "id": "mobilint/bert-base-uncased",
-              "downloads": 202,
+              "downloads": 201,
               "likes": 0,
               "createdAt": "2025-12-09T07:10:45.000Z"
             }
@@ -136,7 +136,7 @@
           "top": [
             {
               "id": "nagayama0706/language_model",
-              "downloads": 31,
+              "downloads": 30,
               "likes": 0,
               "createdAt": "2024-04-11T08:32:20.000Z"
             },
@@ -153,16 +153,16 @@
               "createdAt": "2024-04-16T02:28:32.000Z"
             },
             {
+              "id": "nagayama0706/security_model",
+              "downloads": 12,
+              "likes": 0,
+              "createdAt": "2024-04-16T05:43:41.000Z"
+            },
+            {
               "id": "nagayama0706/administrative_processing_model",
               "downloads": 11,
               "likes": 1,
               "createdAt": "2024-04-16T02:38:39.000Z"
-            },
-            {
-              "id": "nagayama0706/security_model",
-              "downloads": 10,
-              "likes": 0,
-              "createdAt": "2024-04-16T05:43:41.000Z"
             }
           ]
         }
@@ -179,10 +179,10 @@
       "gated": false,
       "createdAt": "2022-03-02T23:29:04.000Z",
       "parameters": 137022720,
-      "downloads": 31759213,
-      "downloadsAllTime": 1002937162,
-      "likes": 3800,
-      "trendingScore": 15,
+      "downloads": 31789190,
+      "downloadsAllTime": 1004042034,
+      "likes": 3803,
+      "trendingScore": 13,
       "parents": [],
       "tree": {
         "finetune": {
@@ -190,31 +190,31 @@
           "top": [
             {
               "id": "huggingface-mic/gpt2-mic",
-              "downloads": 4321,
+              "downloads": 4290,
               "likes": 0,
               "createdAt": "2026-10-12T14:20:36.000Z"
             },
             {
               "id": "wegotomars/gpt2-CoreAI-ANE",
-              "downloads": 2223,
+              "downloads": 2221,
               "likes": 0,
               "createdAt": "2026-11-02T00:05:36.000Z"
             },
             {
               "id": "nikokons/gpt2-greek",
-              "downloads": 912,
+              "downloads": 894,
               "likes": 2,
               "createdAt": "2022-03-02T23:29:05.000Z"
             },
             {
               "id": "harpertoken/chat",
-              "downloads": 808,
+              "downloads": 749,
               "likes": 0,
               "createdAt": "2025-02-23T20:37:01.000Z"
             },
             {
               "id": "TahiraAbbas/gpt2-wikitext",
-              "downloads": 761,
+              "downloads": 736,
               "likes": 1,
               "createdAt": "2026-11-08T04:52:17.000Z"
             }
@@ -225,31 +225,31 @@
           "top": [
             {
               "id": "peft-internal-testing/gpt2-lora-random",
-              "downloads": 23386,
+              "downloads": 24134,
               "likes": 0,
               "createdAt": "2023-11-22T11:11:21.000Z"
             },
             {
               "id": "augustocsc/gpt2_base_infix_682k",
-              "downloads": 2505,
+              "downloads": 2508,
               "likes": 0,
               "createdAt": "2026-02-19T17:53:20.000Z"
             },
             {
-              "id": "leonvanbokhorst/emotion-gpt2-lora",
-              "downloads": 115,
-              "likes": 0,
-              "createdAt": "2024-05-04T16:45:35.000Z"
-            },
-            {
               "id": "monsterapi/gpt2_alpaca-lora",
-              "downloads": 113,
+              "downloads": 114,
               "likes": 1,
               "createdAt": "2023-05-06T05:59:05.000Z"
             },
             {
+              "id": "leonvanbokhorst/emotion-gpt2-lora",
+              "downloads": 108,
+              "likes": 0,
+              "createdAt": "2024-05-04T16:45:35.000Z"
+            },
+            {
               "id": "RantiRepo/gpt2-DPO-LoRA",
-              "downloads": 94,
+              "downloads": 95,
               "likes": 0,
               "createdAt": "2026-08-28T08:23:23.000Z"
             }
@@ -260,31 +260,31 @@
           "top": [
             {
               "id": "Xenova/gpt2",
-              "downloads": 7986,
+              "downloads": 7937,
               "likes": 12,
               "createdAt": "2023-05-02T21:33:00.000Z"
             },
             {
               "id": "PrunaAI/openai-community-gpt2-GGUF-smashed",
-              "downloads": 6828,
+              "downloads": 7198,
               "likes": 1,
               "createdAt": "2025-02-14T18:02:42.000Z"
             },
             {
               "id": "QuantFactory/gpt2-GGUF",
-              "downloads": 3098,
+              "downloads": 3280,
               "likes": 14,
               "createdAt": "2024-07-04T04:54:24.000Z"
             },
             {
               "id": "PrunaAI/gpt2-GGUF-smashed",
-              "downloads": 2813,
+              "downloads": 2895,
               "likes": 6,
               "createdAt": "2024-05-15T17:13:10.000Z"
             },
             {
               "id": "mradermacher/gpt2-i1-GGUF",
-              "downloads": 1990,
+              "downloads": 2139,
               "likes": 0,
               "createdAt": "2024-09-08T14:31:09.000Z"
             }
@@ -301,7 +301,7 @@
             },
             {
               "id": "amitom/gpt2-Distilgpt-SLERP",
-              "downloads": 13,
+              "downloads": 12,
               "likes": 0,
               "createdAt": "2025-03-23T15:33:03.000Z"
             },
@@ -338,10 +338,10 @@
       "gated": false,
       "createdAt": "2022-03-02T23:29:05.000Z",
       "parameters": 22713728,
-      "downloads": 150478232,
-      "downloadsAllTime": 4402461162,
-      "likes": 5894,
-      "trendingScore": 28,
+      "downloads": 150274387,
+      "downloadsAllTime": 4407891758,
+      "likes": 5900,
+      "trendingScore": 29,
       "parents": [
         {
           "id": "nreimers/MiniLM-L6-H384-uncased",
@@ -354,19 +354,19 @@
           "top": [
             {
               "id": "abdur197/fine-tuned-column-mapper",
-              "downloads": 43170,
+              "downloads": 43812,
               "likes": 0,
               "createdAt": "2025-08-25T03:28:45.000Z"
             },
             {
               "id": "farbodtavakkoli/OTel-Embedding-22M",
-              "downloads": 2106,
+              "downloads": 2155,
               "likes": 2,
               "createdAt": "2026-02-02T10:42:55.000Z"
             },
             {
               "id": "kjarni-ai/all-MiniLM-L6-v2",
-              "downloads": 1097,
+              "downloads": 1102,
               "likes": 0,
               "createdAt": "2026-12-04T15:29:11.000Z"
             },
@@ -378,7 +378,7 @@
             },
             {
               "id": "anass1209/resume-job-matcher-all-MiniLM-L6-v2",
-              "downloads": 531,
+              "downloads": 512,
               "likes": 16,
               "createdAt": "2025-04-16T09:50:27.000Z"
             }
@@ -424,31 +424,31 @@
           "top": [
             {
               "id": "Xenova/all-MiniLM-L6-v2",
-              "downloads": 5789351,
-              "likes": 169,
+              "downloads": 5840633,
+              "likes": 170,
               "createdAt": "2023-05-02T22:46:15.000Z"
             },
             {
               "id": "second-state/All-MiniLM-L6-v2-Embedding-GGUF",
-              "downloads": 142490,
+              "downloads": 143124,
               "likes": 26,
               "createdAt": "2024-03-12T09:36:26.000Z"
             },
             {
-              "id": "leliuga/all-MiniLM-L6-v2-GGUF",
-              "downloads": 124773,
-              "likes": 11,
-              "createdAt": "2024-03-15T12:02:17.000Z"
-            },
-            {
               "id": "zgpu-ai/zlm-v1-iab-classify-edge",
-              "downloads": 89175,
+              "downloads": 85256,
               "likes": 1,
               "createdAt": "2026-09-29T18:21:54.000Z"
             },
             {
+              "id": "leliuga/all-MiniLM-L6-v2-GGUF",
+              "downloads": 81076,
+              "likes": 11,
+              "createdAt": "2024-03-15T12:02:17.000Z"
+            },
+            {
               "id": "Mozilla/smart-tab-embedding",
-              "downloads": 38405,
+              "downloads": 39240,
               "likes": 11,
               "createdAt": "2024-12-16T22:29:12.000Z"
             }
@@ -465,13 +465,13 @@
             },
             {
               "id": "yjoonjang/all-MiniLM-L6-v2-multi-qa-linear-merge",
-              "downloads": 14,
+              "downloads": 13,
               "likes": 0,
               "createdAt": "2026-08-22T12:50:52.000Z"
             },
             {
               "id": "yjoonjang/all-MiniLM-L6-v2-multi-qa-slerp-merge",
-              "downloads": 7,
+              "downloads": 6,
               "likes": 0,
               "createdAt": "2026-08-22T12:56:43.000Z"
             },
@@ -496,10 +496,10 @@
       "gated": "manual",
       "createdAt": "2024-07-18T08:56:00.000Z",
       "parameters": 8030261248,
-      "downloads": 3546788,
-      "downloadsAllTime": 197445106,
-      "likes": 8324,
-      "trendingScore": 47,
+      "downloads": 3544171,
+      "downloadsAllTime": 197581833,
+      "likes": 8346,
+      "trendingScore": 53,
       "parents": [
         {
           "id": "meta-llama/Llama-3.1-8B",
@@ -512,66 +512,66 @@
           "top": [
             {
               "id": "unsloth/Llama-3.1-8B-Instruct",
-              "downloads": 256313,
+              "downloads": 201413,
               "likes": 17,
               "createdAt": "2025-02-15T10:20:05.000Z"
             },
             {
               "id": "EarthSpeciesProject/NatureLM-audio",
-              "downloads": 162206,
-              "likes": 40,
+              "downloads": 168750,
+              "likes": 41,
               "createdAt": "2025-03-07T10:06:40.000Z"
             },
             {
               "id": "unsloth/Meta-Llama-3.1-8B-Instruct",
-              "downloads": 159360,
+              "downloads": 161399,
               "likes": 99,
               "createdAt": "2024-07-23T16:24:05.000Z"
             },
             {
               "id": "nvidia/Llama-3.1-8B-Instruct-FP8",
-              "downloads": 41842,
+              "downloads": 42156,
               "likes": 37,
               "createdAt": "2024-08-29T08:52:39.000Z"
             },
             {
-              "id": "Vikhrmodels/Vikhr-Llama3.1-8B-Instruct-R-21-09-24",
-              "downloads": 17851,
-              "likes": 35,
-              "createdAt": "2024-09-20T20:14:48.000Z"
+              "id": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+              "downloads": 11477,
+              "likes": 50,
+              "createdAt": "2025-06-26T04:06:09.000Z"
             }
           ]
         },
         "adapter": {
-          "count": 3144,
+          "count": 3140,
           "top": [
             {
               "id": "adamkarvonen/checkpoints_latentqa_cls_past_lens_Llama-3_1-8B-Instruct",
-              "downloads": 2347,
+              "downloads": 2283,
               "likes": 1,
               "createdAt": "2025-12-22T01:00:47.000Z"
             },
             {
               "id": "sag-uniroma2/FrameLLaMA-3.1-8B-Instruct-FullFN17",
-              "downloads": 1020,
+              "downloads": 1017,
               "likes": 0,
               "createdAt": "2026-04-15T13:07:09.000Z"
             },
             {
               "id": "VertexAGI/amethyst-1-small",
-              "downloads": 956,
+              "downloads": 966,
               "likes": 0,
               "createdAt": "2026-08-13T19:54:44.000Z"
             },
             {
               "id": "hypaai/Hypa-Llama3.1-8b-SFT",
-              "downloads": 936,
+              "downloads": 930,
               "likes": 0,
               "createdAt": "2026-05-06T15:16:13.000Z"
             },
             {
               "id": "Kawon/llama3.1-food-finetune_v14_r8",
-              "downloads": 667,
+              "downloads": 670,
               "likes": 0,
               "createdAt": "2025-02-14T06:19:24.000Z"
             }
@@ -582,31 +582,31 @@
           "top": [
             {
               "id": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
-              "downloads": 415520,
+              "downloads": 436570,
               "likes": 443,
               "createdAt": "2024-07-23T15:36:34.000Z"
             },
             {
               "id": "GaleneAI/llama-3.1-nemoguard-8b-content-safety-merged-NVFP4",
-              "downloads": 151271,
+              "downloads": 148744,
               "likes": 0,
               "createdAt": "2026-01-19T22:53:26.000Z"
             },
             {
               "id": "MaziyarPanahi/Meta-Llama-3.1-8B-Instruct-GGUF",
-              "downloads": 90051,
+              "downloads": 87858,
               "likes": 40,
               "createdAt": "2024-07-23T16:17:10.000Z"
             },
             {
               "id": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
-              "downloads": 56603,
-              "likes": 108,
+              "downloads": 57619,
+              "likes": 109,
               "createdAt": "2024-07-23T16:09:09.000Z"
             },
             {
               "id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8",
-              "downloads": 45758,
+              "downloads": 44693,
               "likes": 45,
               "createdAt": "2024-07-23T20:48:26.000Z"
             }
@@ -617,27 +617,27 @@
           "top": [
             {
               "id": "microsoft/HARC-Llama-3.1-8B-Instruct",
-              "downloads": 2922,
+              "downloads": 2964,
               "likes": 2,
               "createdAt": "2026-07-02T05:50:14.000Z"
             },
             {
               "id": "voidful/Llama-3.1-TAIDE-R1-8B-Chat",
-              "downloads": 1627,
+              "downloads": 1509,
               "likes": 23,
               "createdAt": "2025-02-23T01:01:42.000Z"
             },
             {
-              "id": "ForSureTesterSim/Llama-3.1-8B-SLERP-0.5",
-              "downloads": 468,
-              "likes": 1,
-              "createdAt": "2026-11-07T21:50:52.000Z"
-            },
-            {
               "id": "QuantFactory/Llama3.1-ArrowSE-v0.4-GGUF",
-              "downloads": 360,
+              "downloads": 1406,
               "likes": 1,
               "createdAt": "2024-07-28T06:17:48.000Z"
+            },
+            {
+              "id": "ForSureTesterSim/Llama-3.1-8B-SLERP-0.5",
+              "downloads": 444,
+              "likes": 1,
+              "createdAt": "2026-11-07T21:50:52.000Z"
             },
             {
               "id": "tartuNLP/Llama-3.1-EstLLM-8B-Instruct-1125",
@@ -660,10 +660,10 @@
       "gated": false,
       "createdAt": "2025-01-20T03:46:07.000Z",
       "parameters": 684489845504,
-      "downloads": 2035925,
-      "downloadsAllTime": 53469635,
-      "likes": 13716,
-      "trendingScore": 6,
+      "downloads": 2074729,
+      "downloadsAllTime": 53551759,
+      "likes": 13720,
+      "trendingScore": 7,
       "parents": [],
       "tree": {
         "finetune": {
@@ -671,31 +671,31 @@
           "top": [
             {
               "id": "silence09/DeepSeek-R1-Small-2layers",
-              "downloads": 34691,
+              "downloads": 36329,
               "likes": 9,
               "createdAt": "2025-02-07T00:59:59.000Z"
             },
             {
               "id": "huggingface-mic/DeepSeek-R1-mic",
-              "downloads": 4200,
+              "downloads": 4150,
               "likes": 0,
               "createdAt": "2026-10-29T16:39:41.000Z"
             },
             {
               "id": "microsoft/MAI-DS-R1",
-              "downloads": 3156,
+              "downloads": 3060,
               "likes": 310,
               "createdAt": "2025-04-16T19:37:19.000Z"
             },
             {
               "id": "nvidia/DeepSeek-R1-NVFP4",
-              "downloads": 1526,
+              "downloads": 1533,
               "likes": 283,
               "createdAt": "2025-02-21T00:41:17.000Z"
             },
             {
               "id": "unsloth/DeepSeek-R1-BF16",
-              "downloads": 1025,
+              "downloads": 989,
               "likes": 24,
               "createdAt": "2025-01-20T09:32:51.000Z"
             }
@@ -706,13 +706,13 @@
           "top": [
             {
               "id": "Veltraxor/Veltraxor_1",
-              "downloads": 158,
+              "downloads": 161,
               "likes": 0,
               "createdAt": "2025-07-28T14:07:37.000Z"
             },
             {
               "id": "Avener/Sd3m",
-              "downloads": 21,
+              "downloads": 22,
               "likes": 0,
               "createdAt": "2024-10-17T08:46:13.000Z"
             },
@@ -741,31 +741,31 @@
           "top": [
             {
               "id": "unsloth/DeepSeek-R1-GGUF-UD",
-              "downloads": 187482,
+              "downloads": 188039,
               "likes": 16,
               "createdAt": "2025-04-20T21:12:47.000Z"
             },
             {
               "id": "unsloth/DeepSeek-R1-GGUF",
-              "downloads": 51662,
+              "downloads": 65430,
               "likes": 1105,
               "createdAt": "2025-01-20T13:09:42.000Z"
             },
             {
               "id": "amd/DeepSeek-R1-MXFP4",
-              "downloads": 13541,
+              "downloads": 13499,
               "likes": 5,
               "createdAt": "2025-05-21T07:55:49.000Z"
             },
             {
               "id": "XythicK/DeepSeek-R1-GGUF",
-              "downloads": 2677,
+              "downloads": 2858,
               "likes": 2,
               "createdAt": "2025-06-12T03:35:11.000Z"
             },
             {
               "id": "mlx-community/DeepSeek-R1-4bit",
-              "downloads": 2246,
+              "downloads": 2217,
               "likes": 39,
               "createdAt": "2025-01-20T18:54:28.000Z"
             }
@@ -776,19 +776,19 @@
           "top": [
             {
               "id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
-              "downloads": 1305,
+              "downloads": 1331,
               "likes": 287,
               "createdAt": "2025-07-02T12:05:00.000Z"
             },
             {
               "id": "tngtech/DeepSeek-R1T-Chimera",
-              "downloads": 249,
+              "downloads": 251,
               "likes": 272,
               "createdAt": "2025-04-26T19:38:10.000Z"
             },
             {
               "id": "TVS759/DeepSeek-TNG-R1T2-Chimera",
-              "downloads": 20,
+              "downloads": 18,
               "likes": 0,
               "createdAt": "2026-09-06T22:31:37.000Z"
             },
@@ -813,10 +813,10 @@
       "gated": false,
       "createdAt": "2025-07-08T10:11:45.000Z",
       "parameters": 3075098624,
-      "downloads": 158388,
-      "downloadsAllTime": 6851778,
-      "likes": 1092,
-      "trendingScore": 4,
+      "downloads": 158473,
+      "downloadsAllTime": 6857963,
+      "likes": 1093,
+      "trendingScore": 2,
       "parents": [
         {
           "id": "HuggingFaceTB/SmolLM3-3B-Base",
@@ -829,25 +829,25 @@
           "top": [
             {
               "id": "huggingface-mic/SmolLM3-3B-mic",
-              "downloads": 3762,
+              "downloads": 3716,
               "likes": 0,
               "createdAt": "2026-10-29T10:57:25.000Z"
             },
             {
               "id": "yujiepan/smollm3-tiny-random",
-              "downloads": 2245,
+              "downloads": 2176,
               "likes": 0,
               "createdAt": "2025-07-10T16:40:26.000Z"
             },
             {
               "id": "shubham-alyan24/SmolLM3-3B-logtriage-GGUF",
-              "downloads": 637,
+              "downloads": 648,
               "likes": 2,
               "createdAt": "2026-10-07T18:46:54.000Z"
             },
             {
               "id": "Bielza/smollm3-dpo-aligned",
-              "downloads": 525,
+              "downloads": 526,
               "likes": 0,
               "createdAt": "2026-12-02T08:54:58.000Z"
             },
@@ -864,25 +864,25 @@
           "top": [
             {
               "id": "webAI-Official/TwIL-LM3",
-              "downloads": 301778,
+              "downloads": 305184,
               "likes": 103,
               "createdAt": "2026-08-03T20:53:55.000Z"
             },
             {
               "id": "notpaulmartin/SmolLM3-3B-flax",
-              "downloads": 11674,
+              "downloads": 11746,
               "likes": 0,
               "createdAt": "2026-10-01T14:14:40.000Z"
             },
             {
               "id": "jstarks/SmolLM3-3B-Weight-Space-Programming",
-              "downloads": 505,
+              "downloads": 506,
               "likes": 0,
               "createdAt": "2026-12-01T04:09:49.000Z"
             },
             {
               "id": "HaroldMath/nano-mini-3b-lora",
-              "downloads": 325,
+              "downloads": 326,
               "likes": 0,
               "createdAt": "2026-11-12T07:34:55.000Z"
             },
@@ -899,31 +899,31 @@
           "top": [
             {
               "id": "ggml-org/SmolLM3-3B-GGUF",
-              "downloads": 91972,
+              "downloads": 101817,
               "likes": 86,
               "createdAt": "2025-07-08T12:36:39.000Z"
             },
             {
               "id": "bartowski/HuggingFaceTB_SmolLM3-3B-GGUF",
-              "downloads": 78236,
+              "downloads": 76385,
               "likes": 15,
               "createdAt": "2025-07-08T16:09:26.000Z"
             },
             {
               "id": "unsloth/SmolLM3-3B-GGUF",
-              "downloads": 14524,
+              "downloads": 15093,
               "likes": 40,
               "createdAt": "2025-07-08T22:00:38.000Z"
             },
             {
               "id": "unsloth/SmolLM3-3B-128K-GGUF",
-              "downloads": 7301,
-              "likes": 51,
+              "downloads": 7801,
+              "likes": 52,
               "createdAt": "2025-07-08T23:13:59.000Z"
             },
             {
               "id": "litert-community/SmolLM3-3B",
-              "downloads": 6624,
+              "downloads": 6570,
               "likes": 3,
               "createdAt": "2026-06-23T22:19:07.000Z"
             }
@@ -953,36 +953,36 @@
       "gated": false,
       "createdAt": "2025-08-04T22:33:29.000Z",
       "parameters": 20914757184,
-      "downloads": 5595953,
-      "downloadsAllTime": 114359631,
-      "likes": 5304,
-      "trendingScore": 28,
+      "downloads": 5537311,
+      "downloadsAllTime": 114512696,
+      "likes": 5307,
+      "trendingScore": 23,
       "parents": [],
       "tree": {
         "finetune": {
-          "count": 597,
+          "count": 601,
           "top": [
             {
               "id": "openai/gpt-oss-safeguard-20b",
-              "downloads": 55722,
+              "downloads": 56356,
               "likes": 285,
               "createdAt": "2025-09-18T18:51:08.000Z"
             },
             {
               "id": "unsloth/gpt-oss-20b-BF16",
-              "downloads": 44460,
+              "downloads": 44932,
               "likes": 37,
               "createdAt": "2025-08-05T17:44:50.000Z"
             },
             {
               "id": "huggingface-mic/gpt_oss-mic",
-              "downloads": 3796,
+              "downloads": 3778,
               "likes": 0,
               "createdAt": "2026-10-12T15:57:06.000Z"
             },
             {
               "id": "kasui-ai/uta-oss-18b",
-              "downloads": 3192,
+              "downloads": 3241,
               "likes": 2,
               "createdAt": "2026-12-01T23:08:59.000Z"
             },
@@ -995,37 +995,37 @@
           ]
         },
         "adapter": {
-          "count": 536,
+          "count": 543,
           "top": [
             {
               "id": "alxjnz76/gesherel-gpt-oss-20b",
-              "downloads": 491,
+              "downloads": 503,
               "likes": 0,
               "createdAt": "2026-11-18T03:38:34.000Z"
             },
             {
               "id": "Henil1/gpt-oss-20b-medical-hindi-english-v1",
-              "downloads": 336,
+              "downloads": 339,
               "likes": 0,
               "createdAt": "2026-12-04T21:21:22.000Z"
             },
             {
-              "id": "roger33303/halo-gpt-oss-20b-eu-ai-act-gap-sft-lora-v2",
+              "id": "charlie-halo/halo-gpt-oss-20b-eu-ai-act-gap-sft-lora-v2",
               "downloads": 310,
               "likes": 1,
               "createdAt": "2026-12-04T21:22:47.000Z"
             },
             {
               "id": "jalesfeva/gpt-oss-20b-invoice-id-lora",
-              "downloads": 273,
+              "downloads": 276,
               "likes": 1,
               "createdAt": "2026-12-02T10:55:48.000Z"
             },
             {
-              "id": "roger33303/halo-gpt-oss-20b-eu-ai-act-gap-sft-lora",
-              "downloads": 205,
-              "likes": 0,
-              "createdAt": "2026-12-04T19:22:36.000Z"
+              "id": "jorge-erdb/gpt-oss-20b-sonnet-flavored-gguf",
+              "downloads": 244,
+              "likes": 1,
+              "createdAt": "2026-05-04T02:09:46.000Z"
             }
           ]
         },
@@ -1034,31 +1034,31 @@
           "top": [
             {
               "id": "ggml-org/gpt-oss-20b-GGUF",
-              "downloads": 630193,
+              "downloads": 638156,
               "likes": 212,
               "createdAt": "2025-08-02T10:45:18.000Z"
             },
             {
               "id": "unsloth/gpt-oss-20b-GGUF",
-              "downloads": 561907,
-              "likes": 938,
+              "downloads": 557897,
+              "likes": 939,
               "createdAt": "2025-08-05T17:12:17.000Z"
             },
             {
               "id": "mlx-community/gpt-oss-20b-MXFP4-Q8",
-              "downloads": 164010,
+              "downloads": 163092,
               "likes": 110,
               "createdAt": "2025-08-29T17:57:36.000Z"
             },
             {
               "id": "lmstudio-community/gpt-oss-20b-GGUF",
-              "downloads": 137502,
+              "downloads": 137815,
               "likes": 93,
               "createdAt": "2025-08-05T17:23:35.000Z"
             },
             {
               "id": "unsloth/gpt-oss-20b-unsloth-bnb-4bit",
-              "downloads": 69615,
+              "downloads": 68763,
               "likes": 41,
               "createdAt": "2025-08-07T16:30:18.000Z"
             }
@@ -1069,13 +1069,13 @@
           "top": [
             {
               "id": "OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview-HF",
-              "downloads": 646163,
+              "downloads": 646826,
               "likes": 10,
               "createdAt": "2025-08-29T13:16:54.000Z"
             },
             {
               "id": "OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview",
-              "downloads": 15308,
+              "downloads": 15082,
               "likes": 85,
               "createdAt": "2025-08-25T16:38:37.000Z"
             },
@@ -1092,10 +1092,10 @@
               "createdAt": "2025-10-23T20:20:58.000Z"
             },
             {
-              "id": "vlnkane/InternVL3_5-GPT-OSS-20B-A4B-Preview",
-              "downloads": 22,
-              "likes": 1,
-              "createdAt": "2025-09-17T07:57:51.000Z"
+              "id": "anjaneyasharma/GeoOSSVision",
+              "downloads": 21,
+              "likes": 0,
+              "createdAt": "2025-12-08T06:57:17.000Z"
             }
           ]
         }
@@ -1112,42 +1112,42 @@
       "gated": false,
       "createdAt": "2026-09-14T14:53:42.000Z",
       "parameters": 744371512,
-      "downloads": 347901,
-      "downloadsAllTime": 936116,
-      "likes": 3329,
-      "trendingScore": 40,
+      "downloads": 336033,
+      "downloadsAllTime": 947698,
+      "likes": 3333,
+      "trendingScore": 37,
       "parents": [],
       "tree": {
         "finetune": {
-          "count": 217,
+          "count": 223,
           "top": [
             {
-              "id": "litert-community/embeddinggemma-2-740m-litert-lm",
-              "downloads": 146227,
-              "likes": 60,
-              "createdAt": "2026-09-29T21:13:11.000Z"
-            },
-            {
               "id": "litert-community/embeddinggemma-2-text-270m-litert-lm",
-              "downloads": 124760,
+              "downloads": 162108,
               "likes": 15,
               "createdAt": "2026-09-29T21:15:59.000Z"
             },
             {
+              "id": "litert-community/embeddinggemma-2-740m-litert-lm",
+              "downloads": 141946,
+              "likes": 61,
+              "createdAt": "2026-09-29T21:13:11.000Z"
+            },
+            {
               "id": "litert-community/embeddinggemma-2-text-vision-440m-litert-lm",
-              "downloads": 25102,
+              "downloads": 25632,
               "likes": 7,
               "createdAt": "2026-09-29T21:15:31.000Z"
             },
             {
               "id": "abacusai/Smaug-AI-Image-Detector",
-              "downloads": 7124,
+              "downloads": 7125,
               "likes": 19,
               "createdAt": "2026-10-16T07:34:56.000Z"
             },
             {
               "id": "huggingface-mic/embeddinggemma-2-mic",
-              "downloads": 3737,
+              "downloads": 3721,
               "likes": 0,
               "createdAt": "2026-10-29T21:19:04.000Z"
             }
@@ -1158,13 +1158,13 @@
           "top": [
             {
               "id": "tc3oliver/TingMix-Large",
-              "downloads": 26,
+              "downloads": 28,
               "likes": 1,
               "createdAt": "2026-10-17T09:28:50.000Z"
             },
             {
               "id": "ThakiCloud/Ko-Voice-Command-Reader-v0.1",
-              "downloads": 20,
+              "downloads": 19,
               "likes": 0,
               "createdAt": "2026-10-18T13:24:37.000Z"
             },
@@ -1189,36 +1189,36 @@
           ]
         },
         "quantized": {
-          "count": 165,
+          "count": 166,
           "top": [
             {
               "id": "onnx-community/embeddinggemma-2-ONNX",
-              "downloads": 451046,
+              "downloads": 458705,
               "likes": 47,
               "createdAt": "2026-10-04T20:51:33.000Z"
             },
             {
               "id": "ggml-org/embeddinggemma-2-GGUF",
-              "downloads": 92674,
+              "downloads": 94728,
               "likes": 63,
               "createdAt": "2026-10-06T16:08:06.000Z"
             },
             {
               "id": "unsloth/embeddinggemma-2-GGUF",
-              "downloads": 79766,
-              "likes": 373,
+              "downloads": 79414,
+              "likes": 374,
               "createdAt": "2026-10-06T10:58:50.000Z"
             },
             {
               "id": "ngquocvinh/EmbeddingGemma-2-GGUF",
-              "downloads": 4183,
+              "downloads": 4196,
               "likes": 1,
               "createdAt": "2026-10-08T02:46:34.000Z"
             },
             {
               "id": "mlx-community/embeddinggemma-2-8bit",
-              "downloads": 3214,
-              "likes": 10,
+              "downloads": 3215,
+              "likes": 11,
               "createdAt": "2026-10-06T15:48:47.000Z"
             }
           ]
@@ -1240,8 +1240,8 @@
       "gated": false,
       "createdAt": "2022-03-02T23:29:05.000Z",
       "parameters": 86567656,
-      "downloads": 9068907,
-      "downloadsAllTime": 217671549,
+      "downloads": 8407949,
+      "downloadsAllTime": 217772021,
       "likes": 1038,
       "trendingScore": 4,
       "parents": [],
@@ -1251,31 +1251,31 @@
           "top": [
             {
               "id": "ISxOdin/vit-base-oxford-iiit-pets",
-              "downloads": 215449,
+              "downloads": 216106,
               "likes": 2,
               "createdAt": "2025-04-01T15:21:11.000Z"
             },
             {
               "id": "sharmajai901/UL_base_classification",
-              "downloads": 6596,
+              "downloads": 6763,
               "likes": 1,
               "createdAt": "2024-06-11T10:02:13.000Z"
             },
             {
               "id": "huggingface-mic/vit-mic",
-              "downloads": 3763,
+              "downloads": 3741,
               "likes": 0,
               "createdAt": "2026-10-12T14:21:11.000Z"
             },
             {
               "id": "ufal/vit-historical-page",
-              "downloads": 3235,
+              "downloads": 3391,
               "likes": 5,
               "createdAt": "2025-03-07T14:02:27.000Z"
             },
             {
               "id": "sharmajai901/UL_interior_classification",
-              "downloads": 3156,
+              "downloads": 3224,
               "likes": 1,
               "createdAt": "2024-06-19T09:22:14.000Z"
             }
@@ -1286,7 +1286,7 @@
           "top": [
             {
               "id": "Ganymede981/ham10000-vit",
-              "downloads": 87,
+              "downloads": 80,
               "likes": 1,
               "createdAt": "2026-05-14T15:30:02.000Z"
             },
@@ -1321,33 +1321,33 @@
           "top": [
             {
               "id": "Xenova/vit-base-patch16-224",
-              "downloads": 3757,
+              "downloads": 3712,
               "likes": 3,
               "createdAt": "2023-05-02T22:25:35.000Z"
             },
             {
               "id": "Arm/vit-base-int8-xnnpack-executorch",
-              "downloads": 1071,
+              "downloads": 1112,
               "likes": 0,
               "createdAt": "2026-05-29T14:12:13.000Z"
             },
             {
               "id": "patcdaniel/UCSCPhytoViT83",
-              "downloads": 709,
+              "downloads": 707,
               "likes": 2,
               "createdAt": "2025-08-05T22:30:18.000Z"
             },
             {
-              "id": "KodaPop/begone-model",
-              "downloads": 101,
-              "likes": 0,
-              "createdAt": "2026-03-03T23:07:03.000Z"
-            },
-            {
               "id": "Arm/vit-b-16-int8-xnnpack-executorch-vivo-x300",
-              "downloads": 99,
+              "downloads": 140,
               "likes": 0,
               "createdAt": "2026-10-12T15:05:19.000Z"
+            },
+            {
+              "id": "KodaPop/begone-model",
+              "downloads": 102,
+              "likes": 0,
+              "createdAt": "2026-03-03T23:07:03.000Z"
             }
           ]
         },
@@ -1368,8 +1368,8 @@
       "gated": false,
       "createdAt": "2022-03-02T23:29:05.000Z",
       "parameters": 427616846,
-      "downloads": 7012561,
-      "downloadsAllTime": 1211111873,
+      "downloads": 6984738,
+      "downloadsAllTime": 1211298397,
       "likes": 2057,
       "trendingScore": 1,
       "parents": [],
@@ -1379,31 +1379,31 @@
           "top": [
             {
               "id": "zer0int/CLIP-GmP-ViT-L-14",
-              "downloads": 5336,
+              "downloads": 5330,
               "likes": 523,
               "createdAt": "2024-06-15T12:47:19.000Z"
             },
             {
               "id": "OpenGVLab/ViCLIP-L-14-hf",
-              "downloads": 4432,
+              "downloads": 3774,
               "likes": 1,
               "createdAt": "2024-09-15T07:53:59.000Z"
             },
             {
               "id": "ryanyip7777/pmc_vit-l-14_hf",
-              "downloads": 1425,
+              "downloads": 1426,
               "likes": 1,
               "createdAt": "2023-09-07T05:58:49.000Z"
             },
             {
               "id": "tanganke/clip-vit-large-patch14_sun397",
-              "downloads": 1353,
+              "downloads": 1343,
               "likes": 0,
               "createdAt": "2024-04-29T04:28:10.000Z"
             },
             {
               "id": "tanganke/clip-vit-large-patch14_eurosat",
-              "downloads": 1343,
+              "downloads": 1333,
               "likes": 0,
               "createdAt": "2024-04-29T04:16:19.000Z"
             }
@@ -1449,19 +1449,19 @@
           "top": [
             {
               "id": "Xenova/clip-vit-large-patch14",
-              "downloads": 5727,
+              "downloads": 5793,
               "likes": 1,
               "createdAt": "2023-09-01T22:44:26.000Z"
             },
             {
               "id": "yuxi-liu-wired/CSD",
-              "downloads": 177,
+              "downloads": 175,
               "likes": 14,
               "createdAt": "2024-09-07T00:31:24.000Z"
             },
             {
               "id": "ycrainyu/spotclue-clip-vit-l14-q4",
-              "downloads": 152,
+              "downloads": 154,
               "likes": 0,
               "createdAt": "2026-11-14T06:05:32.000Z"
             },
@@ -1496,10 +1496,10 @@
       "gated": false,
       "createdAt": "2023-07-25T13:25:51.000Z",
       "parameters": 2567463684,
-      "downloads": 4707621,
-      "downloadsAllTime": 136469311,
-      "likes": 8440,
-      "trendingScore": 15,
+      "downloads": 4711760,
+      "downloadsAllTime": 136625556,
+      "likes": 8443,
+      "trendingScore": 14,
       "parents": [],
       "tree": {
         "finetune": {
@@ -1507,66 +1507,66 @@
           "top": [
             {
               "id": "cagliostrolab/animagine-xl-4.0",
-              "downloads": 731640,
+              "downloads": 729035,
               "likes": 621,
               "createdAt": "2025-01-10T17:51:13.000Z"
             },
             {
               "id": "RunDiffusion/Juggernaut-XL-v9",
-              "downloads": 599083,
-              "likes": 560,
+              "downloads": 593543,
+              "likes": 561,
               "createdAt": "2024-02-18T21:05:03.000Z"
             },
             {
               "id": "RunDiffusion/Juggernaut-XL-Lightning",
-              "downloads": 84236,
+              "downloads": 85781,
               "likes": 72,
               "createdAt": "2024-02-23T20:45:29.000Z"
             },
             {
               "id": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
-              "downloads": 52992,
+              "downloads": 52756,
               "likes": 398,
               "createdAt": "2023-09-01T14:07:10.000Z"
             },
             {
               "id": "RunDiffusion/Juggernaut-XI-v11",
-              "downloads": 24304,
+              "downloads": 23669,
               "likes": 172,
               "createdAt": "2024-07-11T15:47:22.000Z"
             }
           ]
         },
         "adapter": {
-          "count": 9888,
+          "count": 9892,
           "top": [
             {
               "id": "thibaud/controlnet-openpose-sdxl-1.0",
-              "downloads": 150205,
+              "downloads": 151153,
               "likes": 446,
               "createdAt": "2023-08-13T18:14:13.000Z"
             },
             {
               "id": "ProomptEngineer/pe-balloon-diffusion-style",
-              "downloads": 69930,
+              "downloads": 69939,
               "likes": 13,
               "createdAt": "2023-09-01T10:10:15.000Z"
             },
             {
               "id": "AiWise/Juggernaut-XL-V9-GE-RDPhoto2-Lightning_4S",
-              "downloads": 59615,
+              "downloads": 59761,
               "likes": 20,
               "createdAt": "2024-12-26T02:02:33.000Z"
             },
             {
               "id": "diffusers/controlnet-depth-sdxl-1.0",
-              "downloads": 45196,
+              "downloads": 44279,
               "likes": 215,
               "createdAt": "2023-08-12T17:23:20.000Z"
             },
             {
               "id": "nerijs/pixel-art-xl",
-              "downloads": 43678,
+              "downloads": 44137,
               "likes": 672,
               "createdAt": "2023-08-03T19:13:23.000Z"
             }
@@ -1577,31 +1577,31 @@
           "top": [
             {
               "id": "kostakoff/stable-diffusion-xl-base-1.0-GGUF",
-              "downloads": 13071,
+              "downloads": 13339,
               "likes": 2,
               "createdAt": "2026-03-06T07:43:39.000Z"
             },
             {
               "id": "gpustack/stable-diffusion-xl-inpainting-1.0-GGUF",
-              "downloads": 3731,
+              "downloads": 3859,
               "likes": 6,
               "createdAt": "2024-12-24T15:16:44.000Z"
             },
             {
               "id": "Old-Fisherman/SDXL_Finetune_GGUF_Files",
-              "downloads": 2800,
+              "downloads": 3067,
               "likes": 30,
               "createdAt": "2025-01-09T03:45:26.000Z"
             },
             {
               "id": "HyperX-Sentience/SDXL-GGUF",
-              "downloads": 1751,
+              "downloads": 1774,
               "likes": 20,
               "createdAt": "2025-03-06T13:59:11.000Z"
             },
             {
               "id": "flammenai/FlammenSDXL1-GGUF",
-              "downloads": 1126,
+              "downloads": 1121,
               "likes": 0,
               "createdAt": "2026-05-21T16:40:03.000Z"
             }
@@ -1612,7 +1612,7 @@
           "top": [
             {
               "id": "Se7sinBlackbird/AllInOne-XL-V12.5",
-              "downloads": 57,
+              "downloads": 59,
               "likes": 2,
               "createdAt": "2026-04-01T14:10:22.000Z"
             },
@@ -1655,10 +1655,10 @@
       "gated": "auto",
       "createdAt": "2024-07-31T21:13:44.000Z",
       "parameters": 11901408320,
-      "downloads": 285532,
-      "downloadsAllTime": 34947662,
-      "likes": 16191,
-      "trendingScore": 33,
+      "downloads": 285345,
+      "downloadsAllTime": 34963659,
+      "likes": 16205,
+      "trendingScore": 35,
       "parents": [],
       "tree": {
         "finetune": {
@@ -1666,68 +1666,68 @@
           "top": [
             {
               "id": "InstantX/FLUX.1-dev-IP-Adapter",
-              "downloads": 61104,
+              "downloads": 60934,
               "likes": 337,
               "createdAt": "2024-08-14T10:16:54.000Z"
             },
             {
               "id": "Shakker-Labs/FLUX.1-dev-ControlNet-Union-Pro-2.0",
-              "downloads": 31213,
-              "likes": 471,
+              "downloads": 31505,
+              "likes": 472,
               "createdAt": "2025-04-14T08:19:42.000Z"
             },
             {
               "id": "DeepBeepMeep/Flux",
-              "downloads": 18441,
+              "downloads": 18425,
               "likes": 1,
               "createdAt": "2025-07-11T18:59:39.000Z"
             },
             {
               "id": "black-forest-labs/FLUX.1-Krea-dev",
-              "downloads": 18354,
+              "downloads": 17630,
               "likes": 979,
               "createdAt": "2025-07-07T10:39:11.000Z"
             },
             {
               "id": "alimama-creative/FLUX.1-Turbo-Alpha",
-              "downloads": 15214,
+              "downloads": 14975,
               "likes": 642,
               "createdAt": "2024-10-12T09:27:45.000Z"
             }
           ]
         },
         "adapter": {
-          "count": 42655,
+          "count": 42653,
           "top": [
             {
               "id": "ByteDance/Hyper-SD",
-              "downloads": 90751,
+              "downloads": 91409,
               "likes": 1364,
               "createdAt": "2024-04-20T06:34:54.000Z"
             },
             {
               "id": "XLabs-AI/flux-RealismLora",
-              "downloads": 33111,
+              "downloads": 32441,
               "likes": 1262,
               "createdAt": "2024-08-06T21:12:23.000Z"
             },
             {
               "id": "strangerzonehf/Flux-Ultimate-LoRA-Collection",
-              "downloads": 12532,
+              "downloads": 12873,
               "likes": 126,
               "createdAt": "2024-11-18T06:47:02.000Z"
             },
             {
               "id": "GeorgyGUF/adidas-tracksuit-with-three-stripes-lora-experiments",
-              "downloads": 10974,
+              "downloads": 9637,
               "likes": 1,
               "createdAt": "2025-05-05T06:16:36.000Z"
             },
             {
-              "id": "falanaja/Amateur-Photography",
-              "downloads": 4828,
-              "likes": 4,
-              "createdAt": "2024-11-18T05:38:34.000Z"
+              "id": "Muapi/gpt-image-1-style-flux",
+              "downloads": 6406,
+              "likes": 0,
+              "createdAt": "2025-08-19T21:09:54.000Z"
             }
           ]
         },
@@ -1736,31 +1736,31 @@
           "top": [
             {
               "id": "city96/FLUX.1-dev-gguf",
-              "downloads": 252349,
+              "downloads": 248664,
               "likes": 1523,
               "createdAt": "2024-08-15T02:27:07.000Z"
             },
             {
               "id": "unsloth/FLUX.1-dev-GGUF",
-              "downloads": 67384,
-              "likes": 34,
+              "downloads": 67266,
+              "likes": 33,
               "createdAt": "2025-06-30T10:43:08.000Z"
             },
             {
               "id": "calcuis/flux1-gguf",
-              "downloads": 16595,
+              "downloads": 16574,
               "likes": 12,
               "createdAt": "2024-10-19T08:55:13.000Z"
             },
             {
               "id": "nunchaku-ai/nunchaku-flux.1-dev",
-              "downloads": 13683,
+              "downloads": 13640,
               "likes": 51,
               "createdAt": "2025-07-17T00:41:11.000Z"
             },
             {
               "id": "leejet/FLUX.1-dev-gguf",
-              "downloads": 6502,
+              "downloads": 6521,
               "likes": 19,
               "createdAt": "2024-08-23T16:09:42.000Z"
             }
@@ -1771,7 +1771,7 @@
           "top": [
             {
               "id": "sayakpaul/FLUX.1-merged",
-              "downloads": 164,
+              "downloads": 157,
               "likes": 204,
               "createdAt": "2024-08-05T12:30:56.000Z"
             },
@@ -1783,7 +1783,7 @@
             },
             {
               "id": "city96/Flux.1-Heavy-17B",
-              "downloads": 57,
+              "downloads": 56,
               "likes": 26,
               "createdAt": "2024-11-17T20:56:55.000Z"
             },
@@ -1795,7 +1795,7 @@
             },
             {
               "id": "prithivMLmods/Flux.1-Merged",
-              "downloads": 12,
+              "downloads": 11,
               "likes": 3,
               "createdAt": "2025-01-13T12:04:10.000Z"
             }
@@ -1816,8 +1816,8 @@
       "parameters": 859922360,
       "downloads": 1329544,
       "downloadsAllTime": 25573881,
-      "likes": 8300,
-      "trendingScore": 156,
+      "likes": 8405,
+      "trendingScore": 176,
       "parents": [],
       "tree": {
         "finetune": {
@@ -1825,7 +1825,7 @@
           "top": [
             {
               "id": "mlboydaisuke/sam3-CoreAI-official",
-              "downloads": 477,
+              "downloads": 481,
               "likes": 2,
               "createdAt": "2026-06-23T07:19:38.000Z"
             },
@@ -1837,13 +1837,13 @@
             },
             {
               "id": "cubert-gmbh/sam3",
-              "downloads": 312,
+              "downloads": 319,
               "likes": 2,
               "createdAt": "2026-09-04T11:57:12.000Z"
             },
             {
               "id": "mlx-community/sam3-bf16",
-              "downloads": 256,
+              "downloads": 261,
               "likes": 6,
               "createdAt": "2026-03-28T03:50:55.000Z"
             },
@@ -1900,14 +1900,20 @@
               "createdAt": "2025-11-17T23:57:09.000Z"
             },
             {
+              "id": "erectbranch/sam3-gguf",
+              "downloads": 793,
+              "likes": 4,
+              "createdAt": "2026-07-07T04:41:42.000Z"
+            },
+            {
               "id": "mlx-community/sam3-8bit",
-              "downloads": 290,
+              "downloads": 297,
               "likes": 6,
               "createdAt": "2026-03-28T03:57:40.000Z"
             },
             {
               "id": "mlboydaisuke/SAM3-LiteRT",
-              "downloads": 284,
+              "downloads": 281,
               "likes": 4,
               "createdAt": "2026-08-20T06:41:20.000Z"
             },
@@ -1916,12 +1922,6 @@
               "downloads": 253,
               "likes": 0,
               "createdAt": "2026-09-01T12:40:57.000Z"
-            },
-            {
-              "id": "erectbranch/sam3-gguf",
-              "downloads": 182,
-              "likes": 4,
-              "createdAt": "2026-07-07T04:41:42.000Z"
             }
           ]
         },
@@ -1949,43 +1949,43 @@
       "gated": "auto",
       "createdAt": "2026-07-23T07:55:24.000Z",
       "parameters": null,
-      "downloads": 3158044,
-      "downloadsAllTime": 9566579,
-      "likes": 15023,
-      "trendingScore": 324,
+      "downloads": 3133647,
+      "downloadsAllTime": 9664231,
+      "likes": 15150,
+      "trendingScore": 314,
       "parents": [],
       "tree": {
         "finetune": {
-          "count": 55,
+          "count": 56,
           "top": [
             {
               "id": "LiconStudio/LTX-2.5-Multiple-Subject-Reference",
-              "downloads": 16748,
+              "downloads": 16513,
               "likes": 117,
               "createdAt": "2026-08-14T16:59:36.000Z"
             },
             {
               "id": "PhaiModelLab/Phai-M1",
-              "downloads": 10380,
+              "downloads": 10459,
               "likes": 17,
               "createdAt": "2026-11-25T01:55:58.000Z"
             },
             {
               "id": "MrMofer/ltx-2.5-mlx-q8",
-              "downloads": 749,
+              "downloads": 751,
               "likes": 6,
               "createdAt": "2026-08-12T23:08:09.000Z"
             },
             {
               "id": "mlx-community/ltx-2.5-mlx-q8",
-              "downloads": 708,
+              "downloads": 734,
               "likes": 3,
               "createdAt": "2026-08-21T14:51:24.000Z"
             },
             {
               "id": "mlx-community/ltx-2.5-mlx",
-              "downloads": 689,
-              "likes": 7,
+              "downloads": 707,
+              "likes": 8,
               "createdAt": "2026-08-12T16:53:58.000Z"
             }
           ]
@@ -1995,66 +1995,66 @@
           "top": [
             {
               "id": "Lightricks/LTX-2.5-22b-IC-LoRA-Colorization",
-              "downloads": 158373,
-              "likes": 22,
+              "downloads": 158354,
+              "likes": 23,
               "createdAt": "2026-09-10T08:57:31.000Z"
             },
             {
               "id": "Lightricks/LTX-2.5-22b-IC-LoRA-Layout-To-Render",
-              "downloads": 27236,
-              "likes": 209,
+              "downloads": 27127,
+              "likes": 212,
               "createdAt": "2026-09-22T09:48:27.000Z"
             },
             {
+              "id": "Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients",
+              "downloads": 20016,
+              "likes": 170,
+              "createdAt": "2026-09-10T16:55:56.000Z"
+            },
+            {
               "id": "Lightricks/LTX-2.5-22b-IC-LoRA-SDR-To-HDR",
-              "downloads": 20218,
+              "downloads": 19431,
               "likes": 78,
               "createdAt": "2026-09-28T02:55:34.000Z"
             },
             {
-              "id": "Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients",
-              "downloads": 19915,
-              "likes": 169,
-              "createdAt": "2026-09-10T16:55:56.000Z"
-            },
-            {
               "id": "Lightricks/LTX-2.5-22b-IC-LoRA-Refine-Details",
-              "downloads": 18257,
-              "likes": 120,
+              "downloads": 17898,
+              "likes": 121,
               "createdAt": "2026-09-27T14:45:01.000Z"
             }
           ]
         },
         "quantized": {
-          "count": 59,
+          "count": 61,
           "top": [
             {
               "id": "unsloth/LTX-2.5-GGUF",
-              "downloads": 580297,
-              "likes": 73,
+              "downloads": 588452,
+              "likes": 74,
               "createdAt": "2026-10-13T09:07:16.000Z"
             },
             {
               "id": "vantagewithai/LTX-2.5-GGUF",
-              "downloads": 47139,
+              "downloads": 47735,
               "likes": 11,
               "createdAt": "2026-08-12T07:22:45.000Z"
             },
             {
               "id": "realrebelai/LTX-2.5_GGUFs",
-              "downloads": 23776,
+              "downloads": 23774,
               "likes": 45,
               "createdAt": "2026-08-12T01:27:03.000Z"
             },
             {
               "id": "Abiray/LTX-2.5-Distilled-GGUF",
-              "downloads": 23244,
+              "downloads": 20793,
               "likes": 96,
               "createdAt": "2026-08-12T04:59:29.000Z"
             },
             {
               "id": "elix3r/gemma4-12b-with-proj-ltx-2.5-GGUF",
-              "downloads": 19114,
+              "downloads": 19375,
               "likes": 95,
               "createdAt": "2026-08-13T18:04:10.000Z"
             }
@@ -2065,7 +2065,7 @@
           "top": [
             {
               "id": "joeygambino/joyai-echo-ltx25-echoVid-gguf",
-              "downloads": 2915,
+              "downloads": 2882,
               "likes": 7,
               "createdAt": "2026-08-18T08:10:12.000Z"
             },
@@ -2108,8 +2108,8 @@
       "gated": false,
       "createdAt": "2022-03-02T23:29:05.000Z",
       "parameters": 94395552,
-      "downloads": 1306633,
-      "downloadsAllTime": 122361504,
+      "downloads": 1305361,
+      "downloadsAllTime": 122402938,
       "likes": 410,
       "trendingScore": 0,
       "parents": [],
@@ -2119,31 +2119,31 @@
           "top": [
             {
               "id": "prithivMLmods/Common-Voice-Gender-Detection",
-              "downloads": 167306,
+              "downloads": 166795,
               "likes": 36,
               "createdAt": "2025-05-31T10:39:16.000Z"
             },
             {
               "id": "dima806/english_accents_classification",
-              "downloads": 22678,
+              "downloads": 23244,
               "likes": 6,
               "createdAt": "2023-08-27T11:25:04.000Z"
             },
             {
               "id": "Wataru/sfi_w2v2_distill_ears",
-              "downloads": 8806,
+              "downloads": 8312,
               "likes": 0,
               "createdAt": "2025-05-16T01:59:10.000Z"
             },
             {
               "id": "huggingface-mic/wav2vec2-base-960h-mic",
-              "downloads": 3795,
+              "downloads": 3772,
               "likes": 0,
               "createdAt": "2026-10-07T12:15:11.000Z"
             },
             {
               "id": "dima806/music_genres_classification",
-              "downloads": 2067,
+              "downloads": 2095,
               "likes": 41,
               "createdAt": "2023-08-11T21:57:47.000Z"
             }
@@ -2165,31 +2165,31 @@
           "top": [
             {
               "id": "Xenova/wav2vec2-base-960h",
-              "downloads": 27842,
+              "downloads": 27129,
               "likes": 4,
               "createdAt": "2023-07-26T17:48:06.000Z"
             },
             {
               "id": "onnx-community/wav2vec2-base-960h-ONNX",
-              "downloads": 2705,
+              "downloads": 2785,
               "likes": 3,
               "createdAt": "2025-08-13T09:05:45.000Z"
             },
             {
               "id": "liodon-ai/wav2vec2-base-960h-GGUF",
-              "downloads": 262,
+              "downloads": 257,
               "likes": 0,
               "createdAt": "2026-06-28T07:31:12.000Z"
             },
             {
               "id": "cstr/wav2vec2-base-960h-GGUF",
-              "downloads": 216,
+              "downloads": 219,
               "likes": 0,
               "createdAt": "2026-07-11T11:01:54.000Z"
             },
             {
               "id": "litert-community/wav2vec2-base-960h-LiteRT",
-              "downloads": 103,
+              "downloads": 105,
               "likes": 1,
               "createdAt": "2026-08-13T01:58:05.000Z"
             }
@@ -2212,42 +2212,42 @@
       "gated": false,
       "createdAt": "2023-11-07T18:41:14.000Z",
       "parameters": 1543490560,
-      "downloads": 2965394,
-      "downloadsAllTime": 156411475,
-      "likes": 6537,
-      "trendingScore": 15,
+      "downloads": 3002606,
+      "downloadsAllTime": 156560970,
+      "likes": 6540,
+      "trendingScore": 17,
       "parents": [],
       "tree": {
         "finetune": {
-          "count": 1127,
+          "count": 1130,
           "top": [
             {
               "id": "openai/whisper-large-v3-turbo",
-              "downloads": 4405594,
-              "likes": 3522,
+              "downloads": 4424748,
+              "likes": 3525,
               "createdAt": "2024-10-01T07:39:28.000Z"
             },
             {
               "id": "nyralabs/CrisperWhisper",
-              "downloads": 612436,
+              "downloads": 612086,
               "likes": 348,
               "createdAt": "2024-08-29T15:53:10.000Z"
             },
             {
               "id": "danish-foundation-models/edda-v0.2-large",
-              "downloads": 23035,
+              "downloads": 24240,
               "likes": 1,
               "createdAt": "2026-10-09T22:09:15.000Z"
             },
             {
               "id": "typhoon-ai/typhoon-whisper-large-v3",
-              "downloads": 11840,
+              "downloads": 12079,
               "likes": 10,
               "createdAt": "2026-01-08T02:03:59.000Z"
             },
             {
               "id": "ivrit-ai/whisper-large-v3-ct2",
-              "downloads": 7584,
+              "downloads": 7632,
               "likes": 25,
               "createdAt": "2025-03-06T14:26:46.000Z"
             }
@@ -2258,31 +2258,31 @@
           "top": [
             {
               "id": "Flix-AI/flix-swissgerman-lora",
-              "downloads": 518,
+              "downloads": 572,
               "likes": 3,
               "createdAt": "2026-05-25T18:25:42.000Z"
             },
             {
               "id": "AbdelrahmanHassan/whisper-large-v3-egyptian-arabic",
-              "downloads": 419,
+              "downloads": 408,
               "likes": 13,
               "createdAt": "2025-08-04T10:30:52.000Z"
             },
             {
-              "id": "hablaip/whisper-large-v3-chileno-lora",
-              "downloads": 214,
-              "likes": 8,
-              "createdAt": "2026-11-08T16:18:00.000Z"
-            },
-            {
               "id": "montachouig/whisper-large-v3-tunisian",
-              "downloads": 196,
+              "downloads": 202,
               "likes": 1,
               "createdAt": "2026-06-17T12:17:30.000Z"
             },
             {
+              "id": "hablaip/whisper-large-v3-chileno-lora",
+              "downloads": 182,
+              "likes": 8,
+              "createdAt": "2026-11-08T16:18:00.000Z"
+            },
+            {
               "id": "gcoli/whisper-large-v3-swiss-german-mit",
-              "downloads": 169,
+              "downloads": 171,
               "likes": 3,
               "createdAt": "2026-09-23T22:32:25.000Z"
             }
@@ -2293,31 +2293,31 @@
           "top": [
             {
               "id": "handy-computer/whisper-large-v3-gguf",
-              "downloads": 1243235,
+              "downloads": 1251575,
               "likes": 3,
               "createdAt": "2026-04-27T02:20:38.000Z"
             },
             {
               "id": "KBLab/kb-whisper-large",
-              "downloads": 12197,
+              "downloads": 12354,
               "likes": 77,
               "createdAt": "2025-02-14T14:25:04.000Z"
             },
             {
               "id": "xkeyC/whisper-large-v3-turbo-gguf",
-              "downloads": 8090,
+              "downloads": 8024,
               "likes": 41,
               "createdAt": "2025-03-20T13:26:47.000Z"
             },
             {
               "id": "eventhorizon0/tarteel-ai-onnx-whisper-base-ar-quran",
-              "downloads": 3760,
+              "downloads": 3752,
               "likes": 2,
               "createdAt": "2025-12-29T08:55:59.000Z"
             },
             {
               "id": "onnx-community/whisper-large-v3-ONNX",
-              "downloads": 2710,
+              "downloads": 2684,
               "likes": 10,
               "createdAt": "2025-04-23T22:09:40.000Z"
             }
@@ -2334,7 +2334,7 @@
             },
             {
               "id": "AMAImedia/NOESIS-Whisper3-1.6B-Large-Turbo-Darwin-99LANG-ONNX-INT8",
-              "downloads": 84,
+              "downloads": 85,
               "likes": 0,
               "createdAt": "2026-08-27T19:48:20.000Z"
             },
@@ -2359,10 +2359,10 @@
       "gated": "auto",
       "createdAt": "2023-11-16T08:19:01.000Z",
       "parameters": null,
-      "downloads": 5680358,
-      "downloadsAllTime": 365373856,
-      "likes": 5849,
-      "trendingScore": 72,
+      "downloads": 5690064,
+      "downloadsAllTime": 365600446,
+      "likes": 5902,
+      "trendingScore": 78,
       "parents": [],
       "tree": {
         "finetune": {
@@ -2370,31 +2370,31 @@
           "top": [
             {
               "id": "Akchunks/speaker-segmentation-fine-tuned-hindi",
-              "downloads": 55,
+              "downloads": 52,
               "likes": 0,
               "createdAt": "2025-06-11T07:16:29.000Z"
             },
             {
               "id": "Samyak29/speaker-segmentation-fine-tuned-hindi",
-              "downloads": 39,
+              "downloads": 37,
               "likes": 3,
               "createdAt": "2024-08-22T04:27:56.000Z"
             },
             {
               "id": "whitneyten/whitneyTest",
-              "downloads": 35,
+              "downloads": 34,
               "likes": 0,
               "createdAt": "2025-03-14T09:07:47.000Z"
             },
             {
               "id": "Sam3000/bangla-segment",
-              "downloads": 34,
+              "downloads": 32,
               "likes": 0,
               "createdAt": "2026-02-08T07:42:49.000Z"
             },
             {
               "id": "JSWOOK/pyannote_3_fine_tuning",
-              "downloads": 29,
+              "downloads": 27,
               "likes": 4,
               "createdAt": "2024-11-04T14:45:22.000Z"
             }
@@ -2409,7 +2409,7 @@
           "top": [
             {
               "id": "litert-community/Speaker-Diarization-LiteRT",
-              "downloads": 939,
+              "downloads": 898,
               "likes": 2,
               "createdAt": "2026-07-02T08:57:13.000Z"
             }
@@ -2432,9 +2432,9 @@
       "gated": false,
       "createdAt": "2024-10-01T07:39:28.000Z",
       "parameters": 808878080,
-      "downloads": 4405594,
-      "downloadsAllTime": 132225463,
-      "likes": 3522,
+      "downloads": 4424748,
+      "downloadsAllTime": 132393637,
+      "likes": 3525,
       "trendingScore": 17,
       "parents": [
         {
@@ -2444,70 +2444,70 @@
       ],
       "tree": {
         "finetune": {
-          "count": 739,
+          "count": 747,
           "top": [
             {
               "id": "mesolitica/Malaysian-whisper-large-v3-turbo-v3",
-              "downloads": 66438,
+              "downloads": 64088,
               "likes": 11,
               "createdAt": "2025-02-23T08:33:38.000Z"
             },
             {
               "id": "ivrit-ai/whisper-large-v3-turbo-ct2",
-              "downloads": 64434,
+              "downloads": 63921,
               "likes": 32,
               "createdAt": "2025-02-09T15:51:33.000Z"
             },
             {
               "id": "sbintuitions/kana-whisper",
-              "downloads": 34343,
+              "downloads": 34033,
               "likes": 22,
               "createdAt": "2026-05-28T01:25:24.000Z"
             },
             {
               "id": "Zoont/faster-whisper-large-v3-turbo-int8-ct2",
-              "downloads": 18279,
+              "downloads": 18608,
               "likes": 15,
               "createdAt": "2025-01-31T16:04:15.000Z"
             },
             {
               "id": "ivrit-ai/whisper-large-v3-turbo",
-              "downloads": 15886,
+              "downloads": 15846,
               "likes": 11,
               "createdAt": "2025-02-09T12:17:24.000Z"
             }
           ]
         },
         "adapter": {
-          "count": 181,
+          "count": 182,
           "top": [
             {
               "id": "anaszil/whisper-large-v3-turbo-darija",
-              "downloads": 6651,
+              "downloads": 6631,
               "likes": 9,
               "createdAt": "2025-03-26T21:18:31.000Z"
             },
             {
               "id": "Blgn94/whisper-large-v3-turbo-mn-lora",
-              "downloads": 659,
+              "downloads": 653,
               "likes": 1,
               "createdAt": "2026-07-19T05:03:00.000Z"
             },
             {
               "id": "awaaz-se-alfaaz/whisper-turbo-v3-urdu",
-              "downloads": 501,
+              "downloads": 470,
               "likes": 0,
               "createdAt": "2026-08-10T18:47:45.000Z"
             },
             {
               "id": "vezilka-ai/vezilka-whisper-large-v3-turbo-mk-lora",
-              "downloads": 379,
+              "downloads": 385,
               "likes": 0,
               "createdAt": "2026-10-26T14:23:28.000Z"
             },
             {
               "id": "thomaseibner/whisper-large-v3-turbo-us-atc-v3",
-              "downloads": 372,
+              "downloads": 381,
               "likes": 1,
               "createdAt": "2026-09-22T02:07:26.000Z"
             }
@@ -2518,31 +2518,31 @@
           "top": [
             {
               "id": "handy-computer/whisper-large-v3-turbo-gguf",
-              "downloads": 771352,
+              "downloads": 775663,
               "likes": 9,
               "createdAt": "2026-04-27T02:11:18.000Z"
             },
             {
               "id": "onnx-community/whisper-large-v3-turbo",
-              "downloads": 61731,
+              "downloads": 61979,
               "likes": 80,
               "createdAt": "2024-10-01T09:33:07.000Z"
             },
             {
               "id": "Yehor/whisper-large-v3-turbo-quantized-uk",
-              "downloads": 47683,
+              "downloads": 51130,
               "likes": 5,
               "createdAt": "2025-02-24T20:52:17.000Z"
             },
             {
               "id": "onnx-community/whisper-large-v3-turbo_timestamped",
-              "downloads": 22782,
+              "downloads": 23163,
               "likes": 13,
               "createdAt": "2024-10-03T06:22:52.000Z"
             },
             {
               "id": "oxide-lab/whisper-large-v3-turbo-GGUF",
-              "downloads": 4801,
+              "downloads": 4738,
               "likes": 11,
               "createdAt": "2026-01-30T09:16:45.000Z"
             }
@@ -2559,19 +2559,19 @@
             },
             {
               "id": "PL-HFT/whisper-large-v3-turbo-ko-dysarthria",
-              "downloads": 89,
+              "downloads": 98,
               "likes": 1,
               "createdAt": "2026-11-17T11:24:59.000Z"
             },
             {
               "id": "AMAImedia/NOESIS-Whisper3-1.6B-Large-Turbo-Darwin-99LANG-ONNX-INT8",
-              "downloads": 84,
+              "downloads": 85,
               "likes": 0,
               "createdAt": "2026-08-27T19:48:20.000Z"
             },
             {
               "id": "bkbj/Atest",
-              "downloads": 11,
+              "downloads": 10,
               "likes": 0,
               "createdAt": "2024-10-28T22:42:51.000Z"
             }
@@ -2590,10 +2590,10 @@
       "gated": false,
       "createdAt": "2024-12-26T00:20:08.000Z",
       "parameters": null,
-      "downloads": 13816610,
-      "downloadsAllTime": 156895885,
-      "likes": 7479,
-      "trendingScore": 48,
+      "downloads": 13898931,
+      "downloadsAllTime": 157378104,
+      "likes": 7488,
+      "trendingScore": 53,
       "parents": [
         {
           "id": "yl4579/StyleTTS2-LJSpeech",
@@ -2602,35 +2602,35 @@
       ],
       "tree": {
         "finetune": {
-          "count": 113,
+          "count": 114,
           "top": [
             {
               "id": "hexgrad/Kokoro-82M-v1.1-zh",
-              "downloads": 91581,
+              "downloads": 91899,
               "likes": 250,
               "createdAt": "2025-02-27T02:15:25.000Z"
             },
             {
-              "id": "Joakim/kokoro-sv-voices",
-              "downloads": 3754,
-              "likes": 8,
-              "createdAt": "2026-07-08T11:06:07.000Z"
-            },
-            {
               "id": "aufklarer/Kokoro-82M-CoreML",
-              "downloads": 3717,
+              "downloads": 3788,
               "likes": 5,
               "createdAt": "2026-03-09T12:39:32.000Z"
             },
             {
+              "id": "Joakim/kokoro-sv-voices",
+              "downloads": 3782,
+              "likes": 8,
+              "createdAt": "2026-07-08T11:06:07.000Z"
+            },
+            {
               "id": "oddadmix/Nabra-82M-v0.1",
-              "downloads": 2485,
+              "downloads": 2521,
               "likes": 10,
               "createdAt": "2026-07-01T14:40:40.000Z"
             },
             {
               "id": "xmanii/Ava-82M",
-              "downloads": 1977,
+              "downloads": 1898,
               "likes": 24,
               "createdAt": "2026-07-26T20:17:30.000Z"
             }
@@ -2641,25 +2641,25 @@
           "top": [
             {
               "id": "remsky/kokoro-inno-clone-tuner",
-              "downloads": 1620448,
+              "downloads": 1638081,
               "likes": 30,
               "createdAt": "2026-08-31T02:47:06.000Z"
             },
             {
               "id": "AKinvox/kokoro-cloning-v1",
-              "downloads": 491,
+              "downloads": 481,
               "likes": 13,
               "createdAt": "2026-09-27T16:08:13.000Z"
             },
             {
               "id": "Aicraftar/Tharo.G-Eco",
-              "downloads": 165,
+              "downloads": 176,
               "likes": 1,
               "createdAt": "2025-01-22T14:16:34.000Z"
             },
             {
               "id": "AKinvox/kokoro-multispeaker",
-              "downloads": 63,
+              "downloads": 62,
               "likes": 7,
               "createdAt": "2026-10-07T03:53:33.000Z"
             },
@@ -2672,11 +2672,11 @@
           ]
         },
         "quantized": {
-          "count": 148,
+          "count": 151,
           "top": [
             {
               "id": "onnx-community/Kokoro-82M-v1.0-ONNX",
-              "downloads": 1018107,
+              "downloads": 1023813,
               "likes": 301,
               "createdAt": "2025-02-07T11:07:04.000Z"
             },
@@ -2688,19 +2688,19 @@
             },
             {
               "id": "onnx-community/Kokoro-82M-ONNX",
-              "downloads": 80275,
+              "downloads": 80130,
               "likes": 183,
               "createdAt": "2025-01-12T01:48:29.000Z"
             },
             {
               "id": "litert-community/Kokoro-82M",
-              "downloads": 79468,
+              "downloads": 76558,
               "likes": 11,
               "createdAt": "2026-07-07T02:27:31.000Z"
             },
             {
               "id": "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped",
-              "downloads": 30579,
+              "downloads": 29562,
               "likes": 11,
               "createdAt": "2025-02-21T19:49:20.000Z"
             }
@@ -2723,9 +2723,9 @@
       "gated": false,
       "createdAt": "2026-10-01T04:34:57.000Z",
       "parameters": 35899643008,
-      "downloads": 112515,
-      "downloadsAllTime": 158504,
-      "likes": 1362,
+      "downloads": 118342,
+      "downloadsAllTime": 165637,
+      "likes": 1369,
       "trendingScore": 35,
       "parents": [],
       "tree": {
@@ -2734,7 +2734,7 @@
           "top": [
             {
               "id": "pentacoxian-dev/drama3-expressive-medium-GGUF",
-              "downloads": 770,
+              "downloads": 767,
               "likes": 2,
               "createdAt": "2026-10-26T14:44:53.000Z"
             },
@@ -2746,19 +2746,19 @@
             },
             {
               "id": "Drakon7008/Drama-3-EN-RU-LoRA-GGUF",
-              "downloads": 255,
+              "downloads": 258,
               "likes": 4,
               "createdAt": "2026-11-29T16:27:26.000Z"
             },
             {
               "id": "kasparovabi/drama-3-tr-speaker",
-              "downloads": 94,
+              "downloads": 95,
               "likes": 7,
               "createdAt": "2026-10-20T18:33:51.000Z"
             },
             {
               "id": "zealerx/drama-3-mlx-4bit",
-              "downloads": 58,
+              "downloads": 62,
               "likes": 0,
               "createdAt": "2026-11-29T23:29:31.000Z"
             }
@@ -2769,35 +2769,35 @@
           "top": []
         },
         "quantized": {
-          "count": 82,
+          "count": 83,
           "top": [
             {
               "id": "Jmica/Drama-3-GGUF",
-              "downloads": 749196,
-              "likes": 54,
+              "downloads": 766450,
+              "likes": 55,
               "createdAt": "2026-10-13T23:12:44.000Z"
             },
             {
               "id": "ggml-org/drama-3-GGUF",
-              "downloads": 70669,
+              "downloads": 71542,
               "likes": 10,
               "createdAt": "2026-11-16T00:35:18.000Z"
             },
             {
               "id": "pentacoxian-dev/drama3-small-GGUF",
-              "downloads": 59659,
+              "downloads": 59042,
               "likes": 16,
               "createdAt": "2026-10-15T13:38:51.000Z"
             },
             {
               "id": "sakasegawa/drama-3-GGUF",
-              "downloads": 49964,
+              "downloads": 49758,
               "likes": 4,
               "createdAt": "2026-10-15T17:31:03.000Z"
             },
             {
               "id": "0xE2E/Drama-3-Windows-GGUF",
-              "downloads": 16700,
+              "downloads": 15941,
               "likes": 1,
               "createdAt": "2026-10-14T11:48:53.000Z"
             }
@@ -2820,8 +2820,8 @@
       "gated": false,
       "createdAt": "2023-12-05T09:31:24.000Z",
       "parameters": 7063427072,
-      "downloads": 739673,
-      "downloadsAllTime": 43560222,
+      "downloads": 743256,
+      "downloadsAllTime": 43593110,
       "likes": 377,
       "trendingScore": 0,
       "parents": [],
@@ -2831,38 +2831,38 @@
           "top": [
             {
               "id": "huggingface-mic/llava-mic",
-              "downloads": 4175,
+              "downloads": 4147,
               "likes": 0,
               "createdAt": "2026-10-12T15:26:48.000Z"
             },
             {
               "id": "Lordvarun23/llava-1.5-7b-mllmu-ft",
-              "downloads": 90,
+              "downloads": 88,
               "likes": 0,
               "createdAt": "2026-09-26T08:48:52.000Z"
             },
             {
               "id": "huggingface-mic-temp/llava-vllm-mic",
-              "downloads": 72,
+              "downloads": 75,
               "likes": 0,
               "createdAt": "2026-11-26T21:59:12.000Z"
             },
             {
               "id": "unsloth/llava-1.5-7b-hf",
-              "downloads": 65,
+              "downloads": 69,
               "likes": 2,
               "createdAt": "2024-11-21T08:05:09.000Z"
             },
             {
               "id": "TIGER-Lab/Mantis-llava-7b",
-              "downloads": 62,
+              "downloads": 59,
               "likes": 16,
               "createdAt": "2024-04-13T19:19:14.000Z"
             }
           ]
         },
         "adapter": {
-          "count": 195,
+          "count": 196,
           "top": [
             {
               "id": "catworld1212/llava-1.5-7b-hf-ft-mix-vsft",
@@ -2871,10 +2871,16 @@
               "createdAt": "2024-04-21T14:32:25.000Z"
             },
             {
-              "id": "pratikjalan/selfpo-llava15-7b-chip-ours",
-              "downloads": 31,
+              "id": "sathwikreddy0400/SPIRO-LLaVA-1.5-7B",
+              "downloads": 30,
               "likes": 0,
-              "createdAt": "2026-11-10T21:38:33.000Z"
+              "createdAt": "2026-12-07T20:11:33.000Z"
+            },
+            {
+              "id": "pratikjalan/selfpo-llava15-7b-chip-native",
+              "downloads": 29,
+              "likes": 0,
+              "createdAt": "2026-11-12T05:15:32.000Z"
             },
             {
               "id": "pratikjalan/selfpo-llava15-7b-mdpo-native",
@@ -2883,16 +2889,10 @@
               "createdAt": "2026-11-12T05:27:21.000Z"
             },
             {
-              "id": "pratikjalan/selfpo-llava15-7b-chip-native",
-              "downloads": 28,
+              "id": "pratikjalan/selfpo-llava15-7b-mdpo-random",
+              "downloads": 27,
               "likes": 0,
-              "createdAt": "2026-11-12T05:15:32.000Z"
-            },
-            {
-              "id": "sathwikreddy0400/SPIRO-LLaVA-1.5-7B",
-              "downloads": 28,
-              "likes": 0,
-              "createdAt": "2026-12-07T20:11:33.000Z"
+              "createdAt": "2026-11-12T05:26:54.000Z"
             }
           ]
         },
@@ -2901,7 +2901,7 @@
           "top": [
             {
               "id": "unsloth/llava-1.5-7b-hf-bnb-4bit",
-              "downloads": 1400,
+              "downloads": 1352,
               "likes": 7,
               "createdAt": "2024-11-21T08:17:46.000Z"
             },
@@ -2913,7 +2913,7 @@
             },
             {
               "id": "Marwan02/llava-1.5-7b-hf-Q4_K_M-GGUF",
-              "downloads": 25,
+              "downloads": 24,
               "likes": 1,
               "createdAt": "2025-05-14T17:40:04.000Z"
             },
@@ -2942,8 +2942,8 @@
       "gated": false,
       "createdAt": "2024-06-15T00:34:55.000Z",
       "parameters": 776721497,
-      "downloads": 223233,
-      "downloadsAllTime": 24551847,
+      "downloads": 223017,
+      "downloadsAllTime": 24566112,
       "likes": 1864,
       "trendingScore": 1,
       "parents": [],
@@ -2959,7 +2959,7 @@
             },
             {
               "id": "gokaygokay/Florence-2-Flux-Large",
-              "downloads": 3219,
+              "downloads": 3144,
               "likes": 62,
               "createdAt": "2024-08-25T16:29:57.000Z"
             },
@@ -2971,13 +2971,13 @@
             },
             {
               "id": "thwri/CogFlorence-2.2-Large",
-              "downloads": 2383,
+              "downloads": 2349,
               "likes": 44,
               "createdAt": "2024-08-23T07:41:13.000Z"
             },
             {
               "id": "thwri/CogFlorence-2.1-Large",
-              "downloads": 2201,
+              "downloads": 2110,
               "likes": 27,
               "createdAt": "2024-07-27T07:05:50.000Z"
             }
@@ -3023,19 +3023,19 @@
           "top": [
             {
               "id": "onnx-community/Florence-2-large",
-              "downloads": 305,
+              "downloads": 301,
               "likes": 20,
               "createdAt": "2024-06-22T15:07:24.000Z"
             },
             {
               "id": "mlboydaisuke/Florence-2-large-ExecuTorch",
-              "downloads": 121,
+              "downloads": 115,
               "likes": 0,
               "createdAt": "2026-08-24T08:19:14.000Z"
             },
             {
               "id": "silv4souz4/florence-2-large-coreai-w8a16",
-              "downloads": 16,
+              "downloads": 14,
               "likes": 0,
               "createdAt": "2026-10-12T13:02:33.000Z"
             }
@@ -3046,7 +3046,7 @@
           "top": [
             {
               "id": "bkbj/Atest",
-              "downloads": 11,
+              "downloads": 10,
               "likes": 0,
               "createdAt": "2024-10-28T22:42:51.000Z"
             }
@@ -3065,10 +3065,10 @@
       "gated": false,
       "createdAt": "2025-01-26T09:26:37.000Z",
       "parameters": 8292166656,
-      "downloads": 3050211,
-      "downloadsAllTime": 113442049,
-      "likes": 1747,
-      "trendingScore": 9,
+      "downloads": 3027544,
+      "downloadsAllTime": 113556657,
+      "likes": 1749,
+      "trendingScore": 8,
       "parents": [],
       "tree": {
         "finetune": {
@@ -3082,25 +3082,25 @@
             },
             {
               "id": "TIGER-Lab/VideoScore2",
-              "downloads": 20359,
+              "downloads": 20176,
               "likes": 5,
               "createdAt": "2025-09-19T03:19:16.000Z"
             },
             {
               "id": "nvidia/Cosmos-Reason1-7B",
-              "downloads": 16070,
+              "downloads": 16021,
               "likes": 246,
               "createdAt": "2025-04-18T17:52:36.000Z"
             },
             {
               "id": "xlangai/OpenCUA-7B",
-              "downloads": 12230,
-              "likes": 34,
+              "downloads": 12524,
+              "likes": 35,
               "createdAt": "2025-07-24T08:42:41.000Z"
             },
             {
               "id": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
-              "downloads": 7035,
+              "downloads": 6816,
               "likes": 7,
               "createdAt": "2025-01-29T02:20:49.000Z"
             }
@@ -3111,31 +3111,31 @@
           "top": [
             {
               "id": "nomic-ai/colnomic-embed-multimodal-7b",
-              "downloads": 3647,
+              "downloads": 3677,
               "likes": 110,
               "createdAt": "2025-03-31T14:56:14.000Z"
             },
             {
               "id": "EditScore/EditScore-7B",
-              "downloads": 309,
+              "downloads": 292,
               "likes": 11,
               "createdAt": "2025-09-27T13:17:47.000Z"
             },
             {
               "id": "nomic-ai/nomic-embed-multimodal-7b",
-              "downloads": 226,
+              "downloads": 215,
               "likes": 50,
               "createdAt": "2025-03-29T16:58:25.000Z"
             },
             {
               "id": "brishen/colnomic-embed-multimodal-7b-GGUF",
-              "downloads": 158,
+              "downloads": 161,
               "likes": 1,
               "createdAt": "2026-05-01T02:31:57.000Z"
             },
             {
               "id": "blueberryOS/BerryLume-7B-v1",
-              "downloads": 111,
+              "downloads": 112,
               "likes": 0,
               "createdAt": "2026-12-01T09:00:38.000Z"
             }
@@ -3146,13 +3146,13 @@
           "top": [
             {
               "id": "nvidia/Qwen2.5-VL-7B-Instruct-NVFP4",
-              "downloads": 375826,
+              "downloads": 375763,
               "likes": 16,
               "createdAt": "2025-09-10T03:04:44.000Z"
             },
             {
               "id": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
-              "downloads": 264531,
+              "downloads": 263857,
               "likes": 255,
               "createdAt": "2025-05-11T13:03:32.000Z"
             },
@@ -3164,13 +3164,13 @@
             },
             {
               "id": "RedHatAI/Qwen2.5-VL-7B-Instruct-FP8-Dynamic",
-              "downloads": 211017,
+              "downloads": 213086,
               "likes": 6,
               "createdAt": "2025-02-06T16:29:20.000Z"
             },
             {
               "id": "mradermacher/Qwen2.5-VL-7B-Instruct-GGUF",
-              "downloads": 175692,
+              "downloads": 173521,
               "likes": 7,
               "createdAt": "2025-04-11T21:41:13.000Z"
             }
@@ -3181,13 +3181,13 @@
           "top": [
             {
               "id": "diyanmuhhamed/Qwen-VL-Coder-R1-7B",
-              "downloads": 199,
+              "downloads": 183,
               "likes": 0,
               "createdAt": "2026-07-15T15:20:58.000Z"
             },
             {
               "id": "YongchengYAO/MedVision__SFT-m__qwen25vl-7b__TL",
-              "downloads": 16,
+              "downloads": 17,
               "likes": 0,
               "createdAt": "2025-09-17T06:43:13.000Z"
             },
@@ -3199,13 +3199,13 @@
             },
             {
               "id": "voidful/Qwen2.5-7b-ds-vl",
-              "downloads": 13,
+              "downloads": 11,
               "likes": 0,
               "createdAt": "2025-03-15T15:33:42.000Z"
             },
             {
               "id": "YongchengYAO/MedVision__SFT-m__qwen25vl-7b__detect",
-              "downloads": 12,
+              "downloads": 11,
               "likes": 0,
               "createdAt": "2025-09-19T13:32:39.000Z"
             }
@@ -3224,10 +3224,10 @@
       "gated": "manual",
       "createdAt": "2025-03-01T19:10:19.000Z",
       "parameters": 27432406640,
-      "downloads": 186988,
-      "downloadsAllTime": 17951338,
-      "likes": 2084,
-      "trendingScore": 2,
+      "downloads": 195045,
+      "downloadsAllTime": 17965633,
+      "likes": 2085,
+      "trendingScore": 3,
       "parents": [
         {
           "id": "google/gemma-3-27b-pt",
@@ -3236,54 +3236,54 @@
       ],
       "tree": {
         "finetune": {
-          "count": 457,
+          "count": 458,
           "top": [
             {
               "id": "unsloth/gemma-3-27b-it",
-              "downloads": 23899,
+              "downloads": 23923,
               "likes": 16,
               "createdAt": "2025-03-12T06:50:10.000Z"
             },
             {
               "id": "m8than/gemma-3-27b-lenientchatfix",
-              "downloads": 3357,
+              "downloads": 3234,
               "likes": 0,
               "createdAt": "2025-06-23T17:47:44.000Z"
             },
             {
               "id": "Alevnokc/Gemma-3-27B-Roblox-Luau",
-              "downloads": 1919,
+              "downloads": 1881,
               "likes": 3,
               "createdAt": "2026-02-28T20:50:40.000Z"
             },
             {
               "id": "TorpedoSoftware/Gemma-3-27B-Roblox-Luau",
-              "downloads": 1073,
+              "downloads": 1070,
               "likes": 1,
               "createdAt": "2025-04-19T05:22:13.000Z"
             },
             {
               "id": "EPFLiGHT/Gemma-3-27B-MeditronFO",
-              "downloads": 865,
+              "downloads": 828,
               "likes": 3,
               "createdAt": "2026-05-08T11:43:28.000Z"
             }
           ]
         },
         "adapter": {
-          "count": 320,
+          "count": 319,
           "top": [
             {
-              "id": "adamkarvonen/checkpoints_latentqa_cls_past_lens_gemma-3-27b-it",
-              "downloads": 74,
-              "likes": 0,
-              "createdAt": "2025-12-26T16:25:31.000Z"
-            },
-            {
               "id": "U2DIA/gemma4-particle-edu-loras",
-              "downloads": 72,
+              "downloads": 76,
               "likes": 0,
               "createdAt": "2026-04-11T06:09:06.000Z"
+            },
+            {
+              "id": "adamkarvonen/checkpoints_latentqa_cls_past_lens_gemma-3-27b-it",
+              "downloads": 60,
+              "likes": 0,
+              "createdAt": "2025-12-26T16:25:31.000Z"
             },
             {
               "id": "med-bsd/gemma-tounsi-alpha",
@@ -3310,31 +3310,31 @@
           "top": [
             {
               "id": "gaunernst/gemma-3-27b-it-int4-awq",
-              "downloads": 1035346,
+              "downloads": 1021960,
               "likes": 40,
               "createdAt": "2025-03-21T14:11:46.000Z"
             },
             {
               "id": "MaziyarPanahi/gemma-3-27b-it-GGUF",
-              "downloads": 89086,
+              "downloads": 86939,
               "likes": 8,
               "createdAt": "2025-03-12T14:56:14.000Z"
             },
             {
               "id": "ISTA-DASLab/gemma-3-27b-it-GPTQ-4b-128g",
-              "downloads": 66379,
+              "downloads": 77342,
               "likes": 43,
               "createdAt": "2025-03-14T07:58:52.000Z"
             },
             {
               "id": "unsloth/gemma-3-27b-it-GGUF",
-              "downloads": 64856,
+              "downloads": 65510,
               "likes": 212,
               "createdAt": "2025-03-12T10:15:27.000Z"
             },
             {
               "id": "RedHatAI/gemma-3-27b-it-FP8-dynamic",
-              "downloads": 28877,
+              "downloads": 29102,
               "likes": 13,
               "createdAt": "2025-04-28T13:56:47.000Z"
             }
@@ -3345,7 +3345,7 @@
           "top": [
             {
               "id": "allura-org/Gemma-3-Glitter-27B",
-              "downloads": 51,
+              "downloads": 47,
               "likes": 9,
               "createdAt": "2025-04-18T02:52:03.000Z"
             },
@@ -3382,113 +3382,113 @@
       "gated": false,
       "createdAt": "2026-08-05T08:22:59.000Z",
       "parameters": 27781427952,
-      "downloads": 4257099,
-      "downloadsAllTime": 26388597,
-      "likes": 21298,
-      "trendingScore": 116,
+      "downloads": 4217370,
+      "downloadsAllTime": 26469106,
+      "likes": 21367,
+      "trendingScore": 84,
       "parents": [],
       "tree": {
         "finetune": {
-          "count": 1177,
+          "count": 1191,
           "top": [
             {
               "id": "incoai/Qwen3.8-27B-DFlash2",
-              "downloads": 443488,
-              "likes": 313,
+              "downloads": 442510,
+              "likes": 314,
               "createdAt": "2026-08-18T04:09:16.000Z"
             },
             {
-              "id": "nace-ai/Qwen3.8-27B-DFlash2-Kapitsa",
-              "downloads": 66101,
-              "likes": 1,
-              "createdAt": "2026-11-09T15:49:19.000Z"
-            },
-            {
               "id": "Comfy-Org/Qwen3.8-27B",
-              "downloads": 64830,
+              "downloads": 69795,
               "likes": 42,
               "createdAt": "2026-09-16T18:18:10.000Z"
             },
             {
+              "id": "nace-ai/Qwen3.8-27B-DFlash2-Kapitsa",
+              "downloads": 66160,
+              "likes": 1,
+              "createdAt": "2026-11-09T15:49:19.000Z"
+            },
+            {
               "id": "z-lab/Qwen3.8-27B-DFlash2",
-              "downloads": 40938,
+              "downloads": 40771,
               "likes": 337,
               "createdAt": "2026-08-15T21:26:10.000Z"
             },
             {
               "id": "Cloudflare/clef",
-              "downloads": 33960,
-              "likes": 2340,
+              "downloads": 31554,
+              "likes": 2342,
               "createdAt": "2026-09-30T21:15:35.000Z"
             }
           ]
         },
         "adapter": {
-          "count": 483,
+          "count": 482,
           "top": [
             {
               "id": "posprivacy/teachmaster",
-              "downloads": 97872,
+              "downloads": 97885,
               "likes": 0,
               "createdAt": "2026-11-17T16:03:16.000Z"
             },
             {
               "id": "hmmsurfeu/Qwen3.8-27B-NY-Podcast",
-              "downloads": 11459,
+              "downloads": 11439,
               "likes": 1,
               "createdAt": "2026-11-07T00:29:38.000Z"
             },
             {
               "id": "fudan-generative-ai/Qwen3.8-27B-REMORY-1.9B",
-              "downloads": 10673,
+              "downloads": 10685,
               "likes": 6,
               "createdAt": "2026-10-07T05:00:30.000Z"
             },
             {
               "id": "harness-hub/Qwen3.8-27B-pi-adapted",
-              "downloads": 5730,
-              "likes": 876,
+              "downloads": 5776,
+              "likes": 877,
               "createdAt": "2026-11-16T06:52:31.000Z"
             },
             {
               "id": "autotrust/AutoTrust-Decider-Pro-Vision-27B",
-              "downloads": 4717,
+              "downloads": 4723,
               "likes": 557,
               "createdAt": "2026-09-30T05:02:23.000Z"
             }
           ]
         },
         "quantized": {
-          "count": 2107,
+          "count": 2116,
           "top": [
             {
               "id": "unsloth/Qwen3.8-27B-GGUF",
-              "downloads": 9115874,
-              "likes": 6195,
+              "downloads": 9149366,
+              "likes": 6206,
               "createdAt": "2026-08-13T08:28:40.000Z"
             },
             {
               "id": "Qwen/Qwen3.8-27B-FP8",
-              "downloads": 5494242,
-              "likes": 982,
+              "downloads": 5397539,
+              "likes": 984,
               "createdAt": "2026-08-13T08:01:58.000Z"
             },
             {
-              "id": "cdiamond/Qwen3.8-27B-iMatrix-NVFP4-MTP-GGUF",
-              "downloads": 2618672,
-              "likes": 40,
-              "createdAt": "2026-08-17T22:29:42.000Z"
-            },
-            {
               "id": "byteshape/Qwen3.8-27B-GGUF",
-              "downloads": 2512674,
+              "downloads": 2553086,
               "likes": 218,
               "createdAt": "2026-08-18T17:02:45.000Z"
             },
             {
+              "id": "cdiamond/Qwen3.8-27B-iMatrix-NVFP4-MTP-GGUF",
+              "downloads": 2542704,
+              "likes": 40,
+              "createdAt": "2026-08-17T22:29:42.000Z"
+            },
+            {
               "id": "lmstudio-community/Qwen3.8-27B-MLX-4bit",
-              "downloads": 2146905,
-              "likes": 120,
+              "downloads": 2097923,
+              "likes": 121,
               "createdAt": "2026-08-14T15:08:24.000Z"
             }
           ]
@@ -3498,31 +3498,31 @@
           "top": [
             {
               "id": "ponzles/Agentic-Harness-3D-Coder-GGUF",
-              "downloads": 97650,
-              "likes": 7,
+              "downloads": 102607,
+              "likes": 9,
               "createdAt": "2026-11-27T20:46:57.000Z"
             },
             {
               "id": "ponzles/Agentic-Harness-Coder-GGUF",
-              "downloads": 83925,
+              "downloads": 87503,
               "likes": 2,
               "createdAt": "2026-11-27T20:46:57.000Z"
             },
             {
               "id": "Andrew-Cocchi/Elia-Qwen3.8-27B-GGUF",
-              "downloads": 3018,
+              "downloads": 3023,
               "likes": 3,
               "createdAt": "2026-11-27T09:17:05.000Z"
             },
             {
               "id": "Deathsquad10/Qwen3.8B-27B-Mix",
-              "downloads": 1852,
+              "downloads": 1856,
               "likes": 1,
               "createdAt": "2026-08-18T09:43:29.000Z"
             },
             {
               "id": "Youssofal/Ternary-Bonsai-2-27B-MTPLX-Optimized-Speed",
-              "downloads": 1781,
+              "downloads": 1740,
               "likes": 21,
               "createdAt": "2026-09-22T10:49:04.000Z"
             }
@@ -3541,42 +3541,42 @@
       "gated": false,
       "createdAt": "2026-10-17T02:40:38.000Z",
       "parameters": 763205315794,
-      "downloads": 523386,
-      "downloadsAllTime": 848123,
-      "likes": 5655,
-      "trendingScore": 112,
+      "downloads": 527811,
+      "downloadsAllTime": 873528,
+      "likes": 5736,
+      "trendingScore": 119,
       "parents": [],
       "tree": {
         "finetune": {
-          "count": 133,
+          "count": 134,
           "top": [
             {
               "id": "jesdga/DeepSeek-V4.1-Flash-1017-Basalt",
-              "downloads": 634741,
-              "likes": 33,
+              "downloads": 648816,
+              "likes": 35,
               "createdAt": "2026-11-05T17:00:47.000Z"
             },
             {
               "id": "ddalcu/DeepSeek-V4.1-Flash-1017-MLX-Serve-Lossless",
-              "downloads": 3319,
+              "downloads": 3318,
               "likes": 8,
               "createdAt": "2026-10-31T21:11:23.000Z"
             },
             {
               "id": "rapid-mlx/DeepSeek-V4.1-Flash-1017-MLX",
-              "downloads": 2427,
+              "downloads": 2384,
               "likes": 6,
               "createdAt": "2026-10-19T14:10:39.000Z"
             },
             {
-              "id": "gatilin/deepseek_vit_412m.deepseek_v4_1_flash_1017",
-              "downloads": 434,
+              "id": "AxonZeta/DeepSeek-V4.1-Flash-1017-AZ-Focus",
+              "downloads": 309,
               "likes": 2,
-              "createdAt": "2026-10-17T08:42:18.000Z"
+              "createdAt": "2026-10-28T11:25:59.000Z"
             },
             {
               "id": "OsaurusAI/DeepSeek-V4.1-Flash-1017-JANGHT1.4",
-              "downloads": 316,
+              "downloads": 302,
               "likes": 0,
               "createdAt": "2026-10-26T12:55:53.000Z"
             }
@@ -3587,25 +3587,25 @@
           "top": [
             {
               "id": "kabachuha/DeepSeek-V4.1-Flash-1017-control-vectors",
-              "downloads": 2935,
+              "downloads": 3239,
               "likes": 8,
               "createdAt": "2026-11-14T14:54:29.000Z"
             },
             {
               "id": "botdevhq/dspark-delta-DeepSeek-V4.1-Flash",
-              "downloads": 363,
+              "downloads": 371,
               "likes": 0,
               "createdAt": "2026-11-28T20:14:06.000Z"
             },
             {
               "id": "phylobio/DeepSeek-V4.1-Flash-epistemic-lora",
-              "downloads": 114,
+              "downloads": 120,
               "likes": 3,
               "createdAt": "2026-11-09T19:38:24.000Z"
             },
             {
               "id": "loglogai/yvligo",
-              "downloads": 51,
+              "downloads": 49,
               "likes": 1,
               "createdAt": "2026-11-06T08:06:27.000Z"
             },
@@ -3618,35 +3618,35 @@
           ]
         },
         "quantized": {
-          "count": 285,
+          "count": 286,
           "top": [
             {
               "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
-              "downloads": 2278648,
-              "likes": 644,
+              "downloads": 2142621,
+              "likes": 650,
               "createdAt": "2026-10-23T09:43:05.000Z"
             },
             {
               "id": "unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
-              "downloads": 856057,
-              "likes": 448,
+              "downloads": 816194,
+              "likes": 449,
               "createdAt": "2026-10-17T20:36:06.000Z"
             },
             {
               "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF",
-              "downloads": 383134,
-              "likes": 266,
+              "downloads": 357758,
+              "likes": 272,
               "createdAt": "2026-11-02T13:52:10.000Z"
             },
             {
               "id": "lxe/DeepSeek-V4.1-Flash-1017-dsx-t16",
-              "downloads": 196614,
+              "downloads": 198630,
               "likes": 8,
               "createdAt": "2026-10-22T20:19:04.000Z"
             },
             {
               "id": "peasantsmith/DeepSeek-V4.1-Flash-1017-Maya-GGUF",
-              "downloads": 190492,
+              "downloads": 191627,
               "likes": 83,
               "createdAt": "2026-10-19T07:48:43.000Z"
             }
@@ -3657,7 +3657,7 @@
           "top": [
             {
               "id": "zhound/Chimera-27B-v0.1-GGUF",
-              "downloads": 650,
+              "downloads": 642,
               "likes": 0,
               "createdAt": "2026-11-07T20:57:51.000Z"
             }
